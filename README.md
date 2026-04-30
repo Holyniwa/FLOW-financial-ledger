@@ -11,6 +11,14 @@ FLOW is a powerful, cosmic-themed financial tracking application built with Reac
 - **Multi-Profile Support**: Save and switch between different financial contexts.
 - **Local File Storage**: Your data stays on your machine in `data.json`.
 
+## Visual Preview
+
+![Dashboard](./screenshots/Dashboard.png)
+![Ledger](./screenshots/Ledger.png)
+![Upcoming Transactions](./screenshots/Upcoming%20Transactions.png)
+![Participants](./screenshots/Participants.png)
+![New Expense](./screenshots/New%20Expense.png)
+
 ## Getting Started
 
 ### Prerequisites
