@@ -21,7 +21,7 @@ FLOW is a powerful, cosmic-themed financial tracking application built with Reac
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/FLOW-financial-ledger.git
+   git clone https://github.com/Holyniwa/FLOW-financial-ledger.git
    ```
 2. Navigate to the project directory:
    ```bash
